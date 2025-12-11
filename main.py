@@ -1,5 +1,5 @@
-# main.py
 from validator import validate_password
+
 
 if __name__ == "__main__":
     pw = input("Parol kiriting: ")
